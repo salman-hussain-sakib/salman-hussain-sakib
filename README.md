@@ -17,7 +17,6 @@
 
 
 <p align="center">
-  <a href="https://portfolio-by-sakib-git-main-muhammadsalmansakibs-projects.vercel.app"><img src="https://img.shields.io/badge/My_Website-Live_Demo-6366f1?style=for-the-badge&logo=vercel&logoColor=white" alt="my website" /></a>
   <a href="https://www.linkedin.com/in/salmanhussainsakib/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:sakibsalmanh@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://twitter.com/sakibsalmanh"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
@@ -245,14 +244,12 @@ in a screenshot.
 [![Next.js](https://img.shields.io/badge/Next.js-16.2-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19.2-blue?style=for-the-badge&logo=react)](https://reactjs.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.0-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com/)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-🚀-6366f1?style=for-the-badge)](https://portfolio-by-sakib-git-main-muhammadsalmansakibs-projects.vercel.app)
 
 My official portfolio — neural HUD interface, glassmorphism, dark/light
 theme engine, Framer Motion animations, resume download and a working
 contact flow. Responsive from mobile to 4K.
 
-- 🌐 **Live website:** https://portfolio-by-sakib-git-main-muhammadsalmansakibs-projects.vercel.app
-- 💻 **Source code:** https://github.com/salman-hussain-sakib/portfolio-sakib
+- 🌐 **Live website:** [visit my portfolio](https://portfolio-three-steel-65.vercel.app/)
 - 🛠️ **Stack:** Next.js (App Router) · React · Tailwind CSS · Framer Motion · Lucide
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -363,7 +360,6 @@ a link you're proud of.
 
 - 📧 **sakibsalmanh@gmail.com** — best for project details
 - 💼 [LinkedIn](https://www.linkedin.com/in/salmanhussainsakib/) — best for "are you real?"
-- 🌐 [Portfolio](https://portfolio-by-sakib-git-main-muhammadsalmansakibs-projects.vercel.app) — best for seeing, not reading
 
 <p align="center">
   <img src="./assets/footer.svg" width="860" alt="thanks for scrolling" />
