@@ -10,25 +10,25 @@
       @keyframes eq{from{transform:scaleY(0.35)}to{transform:scaleY(1)}}
     </style>
   </defs>
-  <text class="mono" x="430" y="38" text-anchor="middle" font-size="17" fill="#8b949e">how my Jarvis thinks — all on my own PC, nothing leaves the machine</text>
-  <path class="wire" d="M196 150 H286 M446 150 H536 M696 150 H740"/>
+  <text class="mono" x="430" y="38" text-anchor="middle" font-size="17" fill="#8b949e">how my Jarvis thinks — listen, understand, decide, act</text>
+  <path class="wire" d="M200 150 H240 M410 150 H450 M620 150 H660"/>
   <g class="mono" text-anchor="middle">
-    <rect class="box" x="36" y="96" width="160" height="108" rx="14" stroke="#22d3ee"/>
+    <rect class="box" x="30" y="96" width="170" height="108" rx="14" stroke="#22d3ee"/>
     <g fill="#22d3ee">
-      <rect class="eq" x="82" y="122" width="7" height="34" rx="3" style="transform-origin:85px 156px"/>
-      <rect class="eq" x="96" y="112" width="7" height="54" rx="3" style="transform-origin:99px 156px;animation-delay:0.2s"/>
-      <rect class="eq" x="110" y="118" width="7" height="42" rx="3" style="transform-origin:113px 156px;animation-delay:0.4s"/>
-      <rect class="eq" x="124" y="126" width="7" height="26" rx="3" style="transform-origin:127px 156px;animation-delay:0.6s"/>
+      <rect class="eq" x="81" y="122" width="7" height="34" rx="3" style="transform-origin:84px 156px"/>
+      <rect class="eq" x="95" y="112" width="7" height="54" rx="3" style="transform-origin:98px 156px;animation-delay:0.2s"/>
+      <rect class="eq" x="109" y="118" width="7" height="42" rx="3" style="transform-origin:112px 156px;animation-delay:0.4s"/>
+      <rect class="eq" x="123" y="126" width="7" height="26" rx="3" style="transform-origin:126px 156px;animation-delay:0.6s"/>
     </g>
-    <text class="t" x="116" y="182">my voice</text>
-    <rect class="box" x="286" y="96" width="160" height="108" rx="14" stroke="#818cf8"/>
-    <text class="t" x="366" y="142">whisper</text><text class="s" x="366" y="168">speech → text</text>
-    <rect class="box" x="536" y="96" width="160" height="108" rx="14" stroke="#c084fc"/>
-    <text class="t" x="616" y="142">ollama</text><text class="s" x="616" y="168">local brain, qwen</text>
-    <rect class="box" x="740" y="96" width="104" height="108" rx="14" stroke="#f472b6"/>
-    <text class="t" x="792" y="142">my PC</text><text class="s" x="792" y="168">acts + replies</text>
+    <text class="t" x="115" y="182">my voice</text>
+    <rect class="box" x="240" y="96" width="170" height="108" rx="14" stroke="#818cf8"/>
+    <text class="t" x="325" y="142">it listens</text><text class="s" x="325" y="168">words → meaning</text>
+    <rect class="box" x="450" y="96" width="170" height="108" rx="14" stroke="#c084fc"/>
+    <text class="t" x="535" y="142">it decides</text><text class="s" x="535" y="168">plans the steps</text>
+    <rect class="box" x="660" y="96" width="170" height="108" rx="14" stroke="#f472b6"/>
+    <text class="t" x="745" y="142">it acts</text><text class="s" x="745" y="168">and answers back</text>
   </g>
-  <circle r="6" fill="#22d3ee"><animateMotion dur="3.6s" repeatCount="indefinite" path="M196 150 H740"/></circle>
-  <circle r="5" fill="#f472b6"><animateMotion dur="3.6s" begin="-1.8s" repeatCount="indefinite" path="M196 150 H740"/></circle>
-  <text class="mono" x="430" y="248" text-anchor="middle" font-size="16" fill="#8b949e">"Jarvis, open YouTube and play 295" — it knows my profile, my tabs, my accent.</text>
+  <circle r="6" fill="#22d3ee"><animateMotion dur="3.6s" repeatCount="indefinite" path="M200 150 H660"/></circle>
+  <circle r="5" fill="#f472b6"><animateMotion dur="3.6s" begin="-1.8s" repeatCount="indefinite" path="M200 150 H660"/></circle>
+  <text class="mono" x="430" y="248" text-anchor="middle" font-size="16" fill="#8b949e">a side project that teaches me patience, one bug at a time.</text>
 </svg>

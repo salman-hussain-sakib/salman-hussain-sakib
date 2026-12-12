@@ -27,7 +27,7 @@
       <text class="sub" x="430" y="200">where everything lives</text></g>
     <g class="row" style="animation-delay:2.3s">
       <circle class="dot" cx="72" cy="244" r="6" fill="#f472b6" style="animation-delay:1.8s"/>
-      <text class="item" x="96" y="252">Linux + Ollama</text>
-      <text class="sub" x="430" y="252">my Jarvis runs on this, fully offline</text></g>
+      <text class="item" x="96" y="252">Linux</text>
+      <text class="sub" x="430" y="252">where I live and build, every day</text></g>
   </g>
 </svg>
