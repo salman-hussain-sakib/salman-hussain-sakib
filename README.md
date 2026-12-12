@@ -35,7 +35,7 @@ actually are.
 
 The rest of the time, I'm teaching my Linux PC to talk back to me. I'm
 building a **Jarvis-style voice assistant that runs 100% locally** — no cloud,
-no API keys, no subscriptions. Just Ollama, a microphone, and a lot of
+no API keys, no subscriptions. Just my voice, a microphone, and a lot of
 stubbornness. It's not finished. It probably never will be. That's the fun
 part, and honestly it's made me a much better developer than any tutorial
 ever did.
@@ -52,7 +52,7 @@ where I admit what I'm still learning.
 |---|---|
 | 📍 **Where** | Bangladesh (UTC+6) — your evening is my morning |
 | 🛠️ **Stack** | Next.js · React · Node.js · Java · MongoDB |
-| 💻 **Machine** | Linux, a 10th-gen i5, and strong opinions about terminals |
+| 💻 **Machine** | Linux, and strong opinions about terminals |
 | 🤖 **Side quest** | a local voice assistant named Jarvis |
 | ☕ **Fuel** | coffee, obviously |
 | 📬 **Reply speed** | fast. I check messages like it's my job — because it is |
@@ -196,23 +196,22 @@ And because your customers are on phones, not on your office monitor:
   <img src="./assets/jarvis.svg" width="860" alt="how my Jarvis thinks" />
 </p>
 
-I say *"Jarvis, open YouTube and play 295"* and my PC has to understand my
-accent, find the right Chrome profile, reuse the right tab instead of
-opening twelve new ones, and actually play the song — all offline, on a
-10th-gen i5 with 16 GB of RAM. Some days it works like magic. Some days it
-opens the guest profile and I question my life choices.
+Some people unwind with games. I unwind by teaching my computer to listen
+to me. Jarvis is my long-running side project — a voice assistant I'm
+building piece by piece, just to see how far I can take it. Some evenings
+it feels like magic. Some evenings it humbles me completely. Both kinds
+of evenings teach me something.
 
-Why build this? Because it's the hardest, most interesting problem I could
-give myself: speech recognition that hears *me* correctly, a local LLM
-(Ollama + Qwen) making decisions, browser automation, operating-system
-control, and a voice that answers back — with zero cloud and zero monthly
-bill. Every layer breaks in its own special way, usually at 2 a.m.
+Why build it? Because it's the hardest, most interesting problem I could
+give myself. It forces me to think about how people actually talk, how
+software should respond, and how to make complicated things feel simple.
+No tutorial hands you that. You earn it, one broken evening at a time —
+usually around 2 a.m., with cold coffee.
 
-Here's what that means for you as a client: after debugging why a computer
-won't listen to me, your dashboard bug is not going to scare me. I debug
-patiently, I read logs properly, and I don't declare something "fixed" until
-I've seen it work with my own eyes. That habit came from Jarvis. It applies
-to everything I ship.
+Here's what that means for you as a client: I debug patiently, I read logs
+properly, and I don't declare something "fixed" until I've seen it work
+with my own eyes. That habit came from Jarvis. It applies to everything
+I ship.
 
 <p align="center">
   <img src="./assets/code-window.svg" width="860" alt="how hiring me works, in code" />
