@@ -241,16 +241,18 @@ in a screenshot.
 
 ### 🌌 my website — futuristic portfolio
 
-[![Next.js](https://img.shields.io/badge/Next.js-16.2-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
-[![React](https://img.shields.io/badge/React-19.2-blue?style=for-the-badge&logo=react)](https://reactjs.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.0-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com/)
+[![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 
-My official portfolio — neural HUD interface, glassmorphism, dark/light
-theme engine, Framer Motion animations, resume download and a working
-contact flow. Responsive from mobile to 4K.
+My portfolio — a dark, glassy one-pager with smooth scroll animations,
+my featured projects with live demos, a skills section, resume download
+and a contact form that actually reaches me. Fast on a phone, not just
+on my own monitor.
 
 - 🌐 **Live website:** [visit my portfolio](https://portfolio-three-steel-65.vercel.app/)
-- 🛠️ **Stack:** Next.js (App Router) · React · Tailwind CSS · Framer Motion · Lucide
+- 🛠️ **Stack:** Next.js (App Router) · React · TypeScript · Tailwind CSS · Framer Motion · Lucide — deployed on Vercel
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
