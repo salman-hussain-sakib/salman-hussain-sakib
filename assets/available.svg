@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="76" viewBox="0 0 860 76">
+  <defs><style>
+    .mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+    .ring{fill:none;stroke:#3fb950;stroke-width:2;animation:ring 2.2s ease-out infinite}
+    @keyframes ring{0%{r:8;opacity:0.9}100%{r:26;opacity:0}}
+  </style></defs>
+  <rect x="130" y="8" width="600" height="60" rx="30" fill="#0d2818" stroke="#238636" stroke-width="1.5"/>
+  <circle class="ring" cx="196" cy="38" r="8"/>
+  <circle cx="196" cy="38" r="8" fill="#3fb950"/>
+  <text class="mono" x="452" y="46" text-anchor="middle" font-size="21" font-weight="bold" fill="#e6edf3">available for new projects</text>
+</svg>

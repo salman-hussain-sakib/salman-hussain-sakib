@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <style>
+      .mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+      .card{fill:#0d1117;stroke:url(#g);stroke-width:2;stroke-dasharray:6 5;animation:march 3.5s linear infinite}
+      @keyframes march{to{stroke-dashoffset:-44}}
+      .title{font-size:21px;font-weight:bold;fill:#e6edf3}
+      .body{font-size:16.5px;fill:#8b949e}
+      .icon{fill:none;stroke:url(#g);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+      .float{animation:float 5s ease-in-out infinite}
+      @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+    </style>
+  </defs>
+  <g class="mono">
+    <g class="float">
+      <rect class="card" x="16" y="26" width="264" height="248" rx="16"/>
+      <path class="icon" d="M52 84 h64 M52 84 v-22 h64 v22 M66 106 l18 -14 14 10 18 -18"/>
+      <text class="title" x="40" y="150">Landing pages</text>
+      <text class="body" x="40" y="182">that load fast and</text>
+      <text class="body" x="40" y="206">make people click.</text>
+      <text class="body" x="40" y="240" fill="#22d3ee">Next.js · React</text>
+    </g>
+    <g class="float" style="animation-delay:1.4s">
+      <rect class="card" x="298" y="26" width="264" height="248" rx="16"/>
+      <path class="icon" d="M334 62 h64 v44 h-64 z M334 76 h64 M348 92 h20 M348 100 h34"/>
+      <text class="title" x="322" y="150">Web apps</text>
+      <text class="body" x="322" y="182">dashboards, tools,</text>
+      <text class="body" x="322" y="206">things people log into daily.</text>
+      <text class="body" x="322" y="240" fill="#a78bfa">React · Node · MongoDB</text>
+    </g>
+    <g class="float" style="animation-delay:2.8s">
+      <rect class="card" x="580" y="26" width="264" height="248" rx="16"/>
+      <path class="icon" d="M636 62 l-22 22 22 22 M684 62 l22 22 -22 22 M668 56 l-16 56"/>
+      <text class="title" x="604" y="150">APIs &amp; backend</text>
+      <text class="body" x="604" y="182">auth, payments, data —</text>
+      <text class="body" x="604" y="206">the boring parts, done right.</text>
+      <text class="body" x="604" y="240" fill="#f472b6">Node.js · Java</text>
+    </g>
+  </g>
+</svg>

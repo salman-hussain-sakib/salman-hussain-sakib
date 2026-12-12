@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330">
+  <defs>
+    <style>
+      .mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:20px}
+      .cmd{fill:#3fb950}.out{fill:#e6edf3}.dim{fill:#8b949e}.hl{fill:#79c0ff}
+      .line{opacity:0;animation:show 0.8s forwards}
+      @keyframes show{0%{opacity:0}3%{opacity:1}100%{opacity:1}}
+      .cur{fill:#22d3ee;animation:blink 1s steps(1) infinite}
+      @keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="858" height="328" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <circle cx="34" cy="28" r="8" fill="#ff5f56"/><circle cx="62" cy="28" r="8" fill="#ffbd2e"/><circle cx="90" cy="28" r="8" fill="#27c93f"/>
+  <text class="mono" x="430" y="35" text-anchor="middle" fill="#8b949e" font-size="16">sakib@linux-pc: ~</text>
+  <g class="mono">
+    <text class="line" x="36" y="88" style="animation-delay:0.2s"><tspan class="cmd">$ whoami</tspan></text>
+    <text class="line out" x="36" y="120" style="animation-delay:1.0s">sakib — I write code, then I make it talk back.</text>
+    <text class="line" x="36" y="162" style="animation-delay:2.2s"><tspan class="cmd">$ ls ~/projects</tspan></text>
+    <text class="line" x="36" y="194" style="animation-delay:3.0s"><tspan class="hl">jarvis/</tspan><tspan class="out">   web-apps/   experiments/</tspan></text>
+    <text class="line" x="36" y="236" style="animation-delay:4.2s"><tspan class="cmd">$ cat jarvis/README.txt</tspan></text>
+    <text class="line dim" x="36" y="268" style="animation-delay:5.0s">a voice assistant that runs 100% on my own PC.</text>
+    <text class="line dim" x="36" y="296" style="animation-delay:5.6s">no cloud. no api keys. just me, linux and ollama.</text>
+  </g>
+  <rect class="cur" x="812" y="282" width="11" height="20"/>
+</svg>
